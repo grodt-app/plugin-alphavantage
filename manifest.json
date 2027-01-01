@@ -1,0 +1,18 @@
+{
+  "id": "alphavantage",
+  "name": "Alpha Vantage",
+  "version": "1.0.0",
+  "description": "Equity search and daily prices from Alpha Vantage, with a key used directly or through RapidAPI.",
+  "apiVersion": 2,
+  "minGrodtVersion": "1.0.0",
+  "providers": {
+    "alphavantage": { "perMinute": 5, "perDay": 500 }
+  },
+  "settings": {
+    "apiKey": { "label": "API key, from RapidAPI or from Alpha Vantage", "secret": true, "required": true },
+    "keySource": { "label": "Key from: rapidapi (the default) or alphavantage" }
+  },
+  "marketDataProviders": {
+    "alphavantage": { "name": "Alpha Vantage" }
+  }
+}

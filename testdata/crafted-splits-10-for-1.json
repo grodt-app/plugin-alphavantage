@@ -1,0 +1,21 @@
+{
+    "symbol": "IBM",
+    "data": [
+        {
+            "effective_date": "2024-06-10",
+            "split_factor": "10.0000"
+        },
+        {
+            "effective_date": "2024-06-09",
+            "split_factor": "2.0000"
+        },
+        {
+            "effective_date": "not-a-day",
+            "split_factor": "3.0000"
+        },
+        {
+            "effective_date": "2024-06-10",
+            "split_factor": "not-a-number"
+        }
+    ]
+}
